@@ -26,6 +26,18 @@ If the keyboard goes to sleep on its own, the monitor stays where it is.
 - A monitor that supports DDC/CI, connected to this PC over DisplayPort or HDMI
 - For the automatic switching, a keyboard paired over Bluetooth. A 2.4 GHz dongle or a cable won't work for this part.
 
+## Tested on
+
+| Part | Mine |
+| --- | --- |
+| Keyboard | Keychron K8 Pro, over Bluetooth |
+| Monitor | Acer XV272U V3, this PC on DisplayPort, second computer on HDMI 2 |
+| Windows | Windows 11 Pro 25H2 (build 26200) |
+| AutoHotkey | 2.0.28 |
+| Graphics card | AMD Radeon RX 7800 XT |
+| Processor | AMD Ryzen 5 7600 |
+| Motherboard | MSI PRO B650M-A WIFI, with its built-in Bluetooth (RZ616) |
+
 ## Setup
 
 1. Install AutoHotkey v2 and download `monkey.ahk`.

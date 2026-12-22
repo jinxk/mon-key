@@ -99,3 +99,7 @@ If it works with your keyboard or monitor, open an issue with the model names an
 ## Licence
 
 [MIT](LICENSE)
+
+---
+
+AI coding tools were used to build this script.

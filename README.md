@@ -1,4 +1,4 @@
-# Monitor Follows Keyboard
+# mon-key: your monitor follows your keyboard
 
 Switch your Bluetooth keyboard to another computer and your monitor switches with it. The keyboard's brightness keys control the monitor too.
 
@@ -28,7 +28,7 @@ If the keyboard goes to sleep on its own, the monitor stays where it is.
 
 ## Setup
 
-1. Install AutoHotkey v2 and download `monitor-follows-keyboard.ahk`.
+1. Install AutoHotkey v2 and download `monkey.ahk`.
 
 2. Find your keyboard's Bluetooth address. Run this in PowerShell:
 
